@@ -41,8 +41,8 @@ const PRODUCTS = [
 const CLUB_SHARE = 0.25;
 const RECYCLBALL_SHARE = 0.75;
 const TVA = 0.20;
-const MONTH = "Avril 2026";
-const DEADLINE = "07 Mai 2026";
+const MONTH = "Mai 2026";
+const DEADLINE = "07 Juin 2026";
 const ADMIN_PASSWORD = "Recyclball2026!";
 
 const fmt = (n) => n.toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
